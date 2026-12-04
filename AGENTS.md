@@ -8,3 +8,13 @@ Instructions for coding agents. Humans and agents follow the same rules in
 - Never put a secret, credential, or customer payload in the repository or in
   a prompt.
 - One task, one branch, one pull request.
+
+## Production changes
+
+Before changing anything that reaches production or the people who use
+it, read and follow plenigon/infra's
+[production change rules](https://github.com/plenigon/infra/blob/main/docs/production-changes.md).
+For this repository that means:
+
+- Every change goes through a pull request, and nothing merges without the
+  full gate passing on its exact tip.

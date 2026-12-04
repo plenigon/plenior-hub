@@ -16,3 +16,8 @@ and the project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
   result. The run's log, public with the repository, names each check and
   its result only; messages go to the service alone.
 - Gate, CI on GitHub-hosted runners, and the repository's ADRs.
+
+### Changed
+
+- `AGENTS.md` points every agent at plenigon/infra's production change
+  rules.
